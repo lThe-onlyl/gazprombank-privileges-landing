@@ -1208,12 +1208,11 @@ a {
 }
 @media (min-width: 1304px) {
   .intro {
-    margin: 0 0 120px 0;
+    margin: 0 0 24px 0;
   }
 }
 .intro__banner-wrapper {
   background-color: #DDF1FF;
-  margin: 0 0 24px 0;
 }
 @media (min-width: 1304px) {
   .intro__banner-wrapper {
@@ -1773,8 +1772,11 @@ a {
 .connect__list-item:nth-child(2)::before {
   content: "2";
 }
-.connect__list-item:last-child::before {
+.connect__list-item:nth-child(3)::before {
   content: "3";
+}
+.connect__list-item:last-child::before {
+  content: "4";
 }
 .connect__item-title {
   margin: 0 0 8px 0;
@@ -2118,6 +2120,9 @@ a {
   }
 }
 
+.discount {
+  margin-bottom: 120px;
+}
 .discount__list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -2130,6 +2135,7 @@ a {
   background-color: #F4F6FA;
   padding: 32px;
   box-sizing: border-box;
+  border-radius: 16px;
 }
 .discount__title {
   font-weight: 600;
@@ -2139,4 +2145,82 @@ a {
 }
 .discount__descr {
   color: #6A6E80;
+}
+
+.advantages {
+  margin-bottom: 120px;
+}
+.advantages__heading {
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 44px;
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #FFFFFF;
+  z-index: 2;
+  margin-bottom: 20px;
+}
+.advantages__box {
+  display: flex;
+  position: relative;
+}
+.advantages__box::before {
+  content: " ";
+  width: 100%;
+  height: 1px;
+  position: absolute;
+  background-color: #476BF0;
+  top: 50%;
+  z-index: 1;
+}
+.advantages__about {
+  color: #6A6E80;
+  text-align: center;
+  margin: 0 0 80px;
+}
+.advantages__descr {
+  margin: 0;
+  text-align: center;
+  color: #6A6E80;
+}
+.advantages__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 120px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 60px;
+}
+.advantages__item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+}
+.advantages__svg {
+  width: 64px;
+  height: 64px;
+  background-color: #476BF0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+.advantages__title {
+  margin: 0;
+  text-align: center;
+}
+.advantages-banner {
+  position: relative;
+  min-height: 154px;
+  background-color: #DDF1FF;
+  border-radius: 16px;
+  padding: 48px 120px;
+}
+.advantages-banner__img {
+  position: absolute;
+  right: 184px;
+  bottom: 0;
 }/*# sourceMappingURL=style.css.map */

@@ -1,4 +1,6 @@
 .discount {
+  margin-bottom: 120px;
+
   &__list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -9,10 +11,10 @@
   }
 
   &__item {
-    background-color: #F4F6FA;
+    background-color: $color-solitude-1;
     padding: 32px;
     box-sizing: border-box;
-
+    border-radius: 16px;
   }
 
   &__title {
