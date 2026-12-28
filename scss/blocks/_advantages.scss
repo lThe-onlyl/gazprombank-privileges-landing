@@ -1,17 +1,32 @@
 .advantages {
-  margin-bottom: 120px;
+  margin-bottom: 60px;
+
+  @include vp-1024 {
+    margin-bottom: 120px;
+  }
 
   &__heading {
-    padding: 0 20px;
     font-weight: 600;
-    font-size: 40px;
-    line-height: 44px;
-    max-width: 740px;
-    margin: 0 auto;
-    text-align: center;
+    font-size: 26px;
+    line-height: 32px;
+    margin: 0 0 20px;
     background-color: $color-white;
     z-index: 2;
-    margin-bottom: 20px;
+    text-align: start;
+
+    @include vp-768 {
+      font-size: 28px;
+      line-height: 32px;
+    }
+
+    @include vp-1024 {
+      padding: 0 20px;
+      margin: 0 auto 20px auto;
+      max-width: 740px;
+      text-align: center;
+      font-size: 40px;
+      line-height: 44px;
+    }
   }
 
   &__box {
@@ -19,72 +34,144 @@
     position: relative;
 
     &::before {
-      content: " ";
       width: 100%;
       height: 1px;
       position: absolute;
       background-color: $color-royal-blue-1;
       top: 50%;
       z-index: 1;
+
+      @include vp-1024 {
+        content: " ";
+      }
     }
   }
 
   &__about {
     color: $color-storm-grey-1;
-    text-align: center;
     margin: 0 0 80px;
+
+    @include vp-1024 {
+      text-align: center;
+    }
   }
 
   &__descr {
     margin: 0;
-    text-align: center;
     color: $color-storm-grey-1;
 
+    &--blue {
+      color: $color-royal-blue-1;
+    }
   }
 
   &__list {
     list-style: none;
     padding: 0;
-    margin: 0 0 120px;
+    margin: 0 0 60px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px 60px;
+    grid-template-columns: 1fr;
+    gap: 12px;
 
+    @include vp-768 {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 13px;
+    }
+
+    @include vp-1024 {
+      gap: 24px 60px;
+      margin-bottom: 120px;
+    }
   }
 
   &__item {
     display: flex;
-    align-items: center;
     gap: 20px;
     flex-direction: column;
-  }
-
-  &__svg {
-    width: 64px;
-    height: 64px;
-    background-color: $color-royal-blue-1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background-color: $color-solitude-1;
     border-radius: 12px;
+    padding: 20px;
+    min-height: 200px;
+
+    @include vp-768 {
+      min-height: 280px;
+    }
+
+    @include vp-1024 {
+      min-height: fit-content;
+      text-align: center;
+      align-items: center;
+      background-color: transparent;
+    }
   }
 
   &__title {
     margin: 0;
-    text-align: center;
+  }
+
+  &__svg {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: $color-black-russian;
+
+    @include vp-1024 {
+      width: 64px;
+      height: 64px;
+      color: $color-white;
+      background-color: $color-royal-blue-1;
+    }
   }
 
   &-banner {
     position: relative;
-    min-height: 154px;
     background-color: $color-alice-blue;
     border-radius: 16px;
-    padding: 48px 120px;
+    padding: 16px 20px;
+
+    @include vp-768 {
+      padding: 25px 24px;
+      min-height: 154px;
+    }
+
+    @include vp-1024 {
+      padding: 48px 100px;
+      min-height: 154px;
+    }
+
+    @include vp-1304 {
+      padding: 48px 120px;
+    }
+
+    &__title {
+      margin: 0 0 8px;
+    }
+
+    &__descr {
+      margin: 0;
+    }
 
     &__img {
       position: absolute;
-      right: 184px;
+      right: 40px;
+      width: 125px;
+      height: 84px;
       bottom: 0;
+      width: 125px;
+      height: 84px;
+
+      @include vp-768 {
+        width: 174px;
+        height: 116px;
+      }
+
+      @include vp-1024 {
+        width: 260px;
+        height: 175px;
+      }
     }
   }
 }
